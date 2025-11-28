@@ -1,0 +1,43 @@
+{
+  "name": "xnmk-genesis",
+  "version": "1.0.0",
+  "description": "XNMk: The Generative Kernel of X1 - Compositional minting program for the Xenial Quantum Economy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xen-network/xnmk-genesis"
+  },
+  "keywords": [
+    "xnmk",
+    "x1",
+    "solana",
+    "anchor",
+    "xenblocks",
+    "generative-kernel",
+    "xenial-quantum-economy"
+  ],
+  "scripts": {
+    "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
+    "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check",
+    "build": "anchor build",
+    "test": "anchor test",
+    "deploy:testnet": "anchor deploy --provider.cluster https://rpc.testnet.x1.xyz",
+    "deploy:mainnet": "anchor deploy --provider.cluster https://rpc.mainnet.x1.xyz"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.32.1",
+    "@solana/spl-token": "^0.4.0",
+    "@solana/web3.js": "^1.91.0"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.5",
+    "@types/chai": "^4.3.11",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.11.0",
+    "chai": "^4.4.1",
+    "mocha": "^10.2.0",
+    "prettier": "^3.2.0",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.3.3"
+  }
+}

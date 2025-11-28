@@ -1,0 +1,267 @@
+WARNING: `anchor-lang` version(0.30.1) and the current CLI version(0.32.1) don't match.
+
+	This can lead to unwanted behavior. To use the same CLI version, add:
+
+	[toolchain]
+	anchor_version = "0.30.1"
+
+	to Anchor.toml
+
+WARNING: `@coral-xyz/anchor` version(^0.30.1) and the current CLI version(0.32.1) don't match.
+
+	This can lead to unwanted behavior. To fix, upgrade the package by running:
+
+	yarn upgrade @coral-xyz/anchor@0.32.1
+
+warning: unexpected `cfg` condition value: `custom-heap`
+  --> src/lib.rs:66:1
+   |
+66 | #[program]
+   | ^^^^^^^^^^
+   |
+   = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+   = help: consider adding `custom-heap` as a feature in `Cargo.toml`
+   = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+   = note: `#[warn(unexpected_cfgs)]` on by default
+   = note: this warning originates in the macro `$crate::custom_heap_default` which comes from the expansion of the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `custom-panic`
+  --> src/lib.rs:66:1
+   |
+66 | #[program]
+   | ^^^^^^^^^^
+   |
+   = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+   = help: consider adding `custom-panic` as a feature in `Cargo.toml`
+   = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+   = note: this warning originates in the macro `$crate::custom_panic_default` which comes from the expansion of the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unused imports: `Burn` and `Transfer`
+  --> src/lib.rs:20:54
+   |
+20 | ...o, Transfer, Bur...
+   |       ^^^^^^^^  ^^^^
+   |
+   = note: `#[warn(unused_imports)]` on by default
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+  --> src/lib.rs:66:1
+   |
+66 | #[program]
+   | ^^^^^^^^^^
+   |
+   = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+   = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+   = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+   = note: this warning originates in the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+  --> src/lib.rs:66:1
+   |
+66 | #[program]
+   | ^^^^^^^^^^
+   |
+   = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+   = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+   = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+   = note: this warning originates in the derive macro `Accounts` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+   --> src/lib.rs:699:10
+    |
+699 | ...ve(Account...
+    |       ^^^^^^^^
+    |
+    = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+    = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: this warning originates in the derive macro `Accounts` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+   --> src/lib.rs:733:10
+    |
+733 | ...ve(Account...
+    |       ^^^^^^^^
+    |
+    = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+    = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: this warning originates in the derive macro `Accounts` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+   --> src/lib.rs:753:10
+    |
+753 | ...ve(Account...
+    |       ^^^^^^^^
+    |
+    = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+    = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: this warning originates in the derive macro `Accounts` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+   --> src/lib.rs:805:10
+    |
+805 | ...ve(Account...
+    |       ^^^^^^^^
+    |
+    = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+    = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: this warning originates in the derive macro `Accounts` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+   --> src/lib.rs:823:10
+    |
+823 | ...ve(Account...
+    |       ^^^^^^^^
+    |
+    = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+    = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: this warning originates in the derive macro `Accounts` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+   --> src/lib.rs:843:10
+    |
+843 | ...ve(Account...
+    |       ^^^^^^^^
+    |
+    = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+    = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: this warning originates in the derive macro `Accounts` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `anchor-debug`
+   --> src/lib.rs:855:10
+    |
+855 | ...ve(Account...
+    |       ^^^^^^^^
+    |
+    = note: expected values for `feature` are: `cpi`, `default`, `idl-build`, `no-entrypoint`, `no-idl`, and `no-log-ix-name`
+    = help: consider adding `anchor-debug` as a feature in `Cargo.toml`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: this warning originates in the derive macro `Accounts` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `xnmk-genesis` (lib) generated 17 warnings (5 duplicates) (run `cargo fix --lib -p xnmk-genesis` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 0.30s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.21s
+warning: the following packages contain code that will be rejected by a future version of Rust: solana-client v1.18.26
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running unittests src/lib.rs (target/debug/deps/xnmk_genesis-46bcf0ad2fc548f9)
+
+Found a 'test' script in the Anchor.toml. Running it as a test suite!
+
+Running test suite: "/home/augmntd/XNMk/xnmk-program/Anchor.toml"
+
+yarn run v1.22.22
+warning ../../package.json: No license field
+$ /home/augmntd/XNMk/xnmk-program/node_modules/.bin/ts-mocha -p ./tsconfig.json -t 1000000 'tests/**/*.ts'
+(node:74497) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/augmntd/XNMk/xnmk-program/tests/xnmk-genesis.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/augmntd/XNMk/xnmk-program/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+  xnmk-genesis
+======================================================================
+XNMk Genesis Program - Test Suite
+======================================================================
+Program ID: HUgAVAE57NQF87ZAAFPAUjB85eP5NxHTmF2VZMERMtx7
+Authority: 69r8QkLnjMBxjw2rU5AQySg9Ze79XNJuFqmDLTMcsf72
+XNMk Mint: AtbQQK1y1E6j56kp4qmVfeC6M1jGcWqPtDKqbVVZZCq8
+Protocol State PDA: GUTb6UCJxMsFjWdmdh6ET29uDYZabd1FpEhfcQVYMNJP
+Mint Authority PDA: A3BAMFQzivvtSPya3a5Fa8uXjP4M3tds3jJj8nvZsW3G
+======================================================================
+    Initialization
+      1) Initializes the XNMk token mint with metadata
+      2) Initializes the protocol state
+    Genesis Ritual
+
+======================================================================
+GENESIS RITUAL
+======================================================================
+Participant: 5UEBna7xgBP5Jj2WVeQQEQuL5smjQUBTvCmMMhApe5bo
+EVM Address: 0x4244a1743bd57a3dbe2aa7914aa0a287437a0efb
+XNM Balance: 420057500000000000000000 wei
+Term: 67 days
+Rank: 239
+Blocks Mined: 56419
+======================================================================
+      3) Executes the Genesis Ritual successfully
+✓ Duplicate genesis correctly rejected
+      ✔ Prevents duplicate genesis for same EVM address
+    Coherence Composition
+      4) Measures TauBit state (applying Dissonance)
+      5) Applies Intent Gate (Î) via Recomposition
+    Admin Functions
+      6) Pauses and resumes protocol
+
+======================================================================
+The minor third resonates. The kernel unfolds.
+======================================================================
+
+
+  1 passing (307ms)
+  6 failing
+
+  1) xnmk-genesis
+       Initialization
+         Initializes the XNMk token mint with metadata:
+     Error: AnchorError caused by account: token_metadata_program. Error Code: InvalidProgramExecutable. Error Number: 3009. Error Message: Program account is not executable.
+      at AnchorError.parse (node_modules/@coral-xyz/anchor/src/error.ts:168:14)
+      at translateError (node_modules/@coral-xyz/anchor/src/error.ts:277:35)
+      at MethodsBuilder.rpc [as _rpcFn] (node_modules/@coral-xyz/anchor/src/program/namespace/rpc.ts:35:29)
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at Context.<anonymous> (tests/xnmk-genesis.ts:103:18)
+
+  2) xnmk-genesis
+       Initialization
+         Initializes the protocol state:
+     Error: AnchorError caused by account: xnmk_mint. Error Code: AccountNotInitialized. Error Number: 3012. Error Message: The program expected this account to be already initialized.
+      at AnchorError.parse (node_modules/@coral-xyz/anchor/src/error.ts:168:14)
+      at translateError (node_modules/@coral-xyz/anchor/src/error.ts:277:35)
+      at MethodsBuilder.rpc [as _rpcFn] (node_modules/@coral-xyz/anchor/src/program/namespace/rpc.ts:35:29)
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at Context.<anonymous> (tests/xnmk-genesis.ts:133:18)
+
+  3) xnmk-genesis
+       Genesis Ritual
+         Executes the Genesis Ritual successfully:
+     Error: AnchorError caused by account: protocol_state. Error Code: AccountNotInitialized. Error Number: 3012. Error Message: The program expected this account to be already initialized.
+      at AnchorError.parse (node_modules/@coral-xyz/anchor/src/error.ts:168:14)
+      at translateError (node_modules/@coral-xyz/anchor/src/error.ts:277:35)
+      at MethodsBuilder.rpc [as _rpcFn] (node_modules/@coral-xyz/anchor/src/program/namespace/rpc.ts:35:29)
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at Context.<anonymous> (tests/xnmk-genesis.ts:189:18)
+
+  4) xnmk-genesis
+       Coherence Composition
+         Measures TauBit state (applying Dissonance):
+     Error: Account does not exist or has no data CFBoD85QUH3LMtsUnqPw68ongVK8TCtysoyx62XbhX3i
+      at AccountClient.fetch (node_modules/@coral-xyz/anchor/src/program/namespace/account.ts:168:13)
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at Context.<anonymous> (tests/xnmk-genesis.ts:286:28)
+
+  5) xnmk-genesis
+       Coherence Composition
+         Applies Intent Gate (Î) via Recomposition:
+     Error: Account does not exist or has no data CFBoD85QUH3LMtsUnqPw68ongVK8TCtysoyx62XbhX3i
+      at AccountClient.fetch (node_modules/@coral-xyz/anchor/src/program/namespace/account.ts:168:13)
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at Context.<anonymous> (tests/xnmk-genesis.ts:309:28)
+
+  6) xnmk-genesis
+       Admin Functions
+         Pauses and resumes protocol:
+     Error: AnchorError caused by account: protocol_state. Error Code: AccountNotInitialized. Error Number: 3012. Error Message: The program expected this account to be already initialized.
+      at AnchorError.parse (node_modules/@coral-xyz/anchor/src/error.ts:168:14)
+      at translateError (node_modules/@coral-xyz/anchor/src/error.ts:277:35)
+      at MethodsBuilder.rpc [as _rpcFn] (node_modules/@coral-xyz/anchor/src/program/namespace/rpc.ts:35:29)
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at Context.<anonymous> (tests/xnmk-genesis.ts:343:7)
+
+
+
+error Command failed with exit code 6.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

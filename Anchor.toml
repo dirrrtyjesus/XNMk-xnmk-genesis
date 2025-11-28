@@ -1,0 +1,72 @@
+# ============================================================================
+# XNMk Genesis Program - Anchor Configuration
+# ============================================================================
+# Deploy to X1 (Solana-compatible) blockchain
+# ============================================================================
+
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+xnmk_genesis = "HUgAVAE57NQF87ZAAFPAUjB85eP5NxHTmF2VZMERMtx7"
+
+[programs.devnet]
+xnmk_genesis = "HUgAVAE57NQF87ZAAFPAUjB85eP5NxHTmF2VZMERMtx7"
+
+[programs.testnet]
+xnmk_genesis = "HUgAVAE57NQF87ZAAFPAUjB85eP5NxHTmF2VZMERMtx7"
+
+[programs.mainnet]
+xnmk_genesis = "HUgAVAE57NQF87ZAAFPAUjB85eP5NxHTmF2VZMERMtx7"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+# X1 Testnet RPC
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+deploy = "anchor deploy --provider.cluster https://rpc.testnet.x1.xyz"
+
+[test]
+startup_wait = 20000
+
+[test.validator]
+url = "https://api.mainnet-beta.solana.com"
+
+[[test.validator.clone]]
+address = "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+
+# ============================================================================
+# Deployment Notes:
+# ============================================================================
+#
+# 1. Set up wallet:
+#    solana-keygen new -o ~/.config/solana/id.json
+#    solana config set -k ~/.config/solana/id.json
+#
+# 2. Configure for X1:
+#    solana config set -u https://rpc.testnet.x1.xyz
+#
+# 3. Fund wallet (X1 testnet):
+#    Visit X1 faucet or transfer from existing wallet
+#
+# 4. Build:
+#    anchor build
+#
+# 5. Get program ID:
+#    solana address -k target/deploy/xnmk_genesis-keypair.json
+#
+# 6. Update program ID in lib.rs and Anchor.toml
+#
+# 7. Deploy:
+#    anchor deploy --provider.cluster https://rpc.testnet.x1.xyz
+#
+# 8. Verify:
+#    solana program show <PROGRAM_ID>
+#
+# ============================================================================

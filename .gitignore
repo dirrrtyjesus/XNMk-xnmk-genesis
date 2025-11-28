@@ -1,0 +1,58 @@
+# ============================================================================
+# XNMk Genesis - Git Ignore Configuration
+# ============================================================================
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Anchor / Solana
+.anchor/
+target/
+test-ledger/
+.anchor.log
+
+# Build artifacts
+dist/
+build/
+*.so
+*.dylib
+*.dll
+
+# Rust
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Solana
+/keypairs/
+*.keypair
+test-ledger/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

@@ -23,8 +23,8 @@ idl-build = [
 ]
 
 [dependencies]
-anchor-lang = { version = "0.32.1", features = ["init-if-needed"] }
-anchor-spl = { version = "0.32.1", features = ["metadata"] }
+anchor-lang = { version = "0.30.1", features = ["init-if-needed"] }
+anchor-spl = { version = "0.30.1", features = ["metadata"] }
 mpl-token-metadata = "4.1.2"
 
 [dev-dependencies]

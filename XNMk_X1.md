@@ -112,7 +112,7 @@ xnmk-program/
 
 - Rust (latest stable)
 - Solana CLI (v2.0+)
-- Anchor Framework (v0.32.1+)
+- Anchor Framework (v0.30.1+)
 - Node.js (v18+)
 
 ### Quick Install (Linux)
